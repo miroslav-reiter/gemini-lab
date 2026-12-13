@@ -34,19 +34,45 @@ Namiesto „Zhrň objednávky“ je užitočnejšie zadať: „Z priloženého C
 7. Pripraviť pracovný checklist a uložiť opakovateľný postup do šablóny alebo Gemu
 8. Preniesť vybraný pracovný kontext z ChatGPT alebo Claude bez celej histórie
 
-## ⌨️ Praktické ovládanie Gemini
+## ⌨️ Používateľské rozhranie Gemini
 
 ![Mapa rozhrania Google Gemini z prezentácie](ai_obrazky/gemini_mapa_rozhrania.png)
 
-| Prvok | Kedy ho použiť |
-| --- | --- |
-| Nový čet | Pri zmene témy alebo keď staré zadania nemajú ovplyvniť odpoveď |
-| História | Pri pokračovaní v už rozpracovanej úlohe |
-| Príloha | Keď má model pracovať s konkrétnym súborom alebo obrázkom |
-| Deep Research | Keď úloha vyžaduje rešerš z viacerých zdrojov a následnú kontrolu citácií |
-| Gems | Keď sa pravidlá zadania opakujú, ale jeho vstup sa mení |
+Mapa z [prezentácie](materials/google_gemini_i_zaciatocnik.pdf) rozdeľuje rozhranie na päť častí: ľavý panel, čet, nástroje, prepojené aplikácie a prácu s odpoveďou.
 
-Pri porovnávaní správ si zapíšte použitý účet, prílohy a znenie zadania. Funkcie, ktoré na konkrétnom účte nevidíte, nenahrádzajte odhadom podľa staršej snímky rozhrania.
+### Ľavý panel: konverzácie, Gems a nastavenia
+
+| Prvok | Čo robí a kedy sa hodí |
+| --- | --- |
+| Nový čet | Otvorí samostatnú konverzáciu. Hodí sa pri zmene témy, keď nechcete pokračovať v zadaní z otvoreného četu |
+| Nedávne konverzácie | Umožňujú nájsť a znovu otvoriť rozpracovaný čet. Napríklad sa vrátite k osnove článku a nadviažete na už dohodnutú štruktúru |
+| Gems | Sprístupňujú vlastných asistentov pre opakované úlohy. Napríklad môžete mať Gem, ktorý po každej porade vypíše rozhodnutia a otvorené úlohy v rovnakom formáte |
+| Nastavenia, aktivita a pomocník | Slúžia na správu nastavení a dostupnej histórie alebo na overenie, prečo niektorá funkcia na účte nie je dostupná |
+
+### Čet: vstupný riadok, model a prílohy
+
+| Prvok | Čo robí a kedy sa hodí |
+| --- | --- |
+| Vstupný riadok | Sem patrí zadanie, potrebný kontext, obmedzenia a požadovaný formát. Pri dlhšom zadaní sa oplatí oddeliť vstupné údaje od pokynov |
+| Výber modelu | Ak je prepínač dostupný, umožňuje prispôsobiť model úlohe. Pri krátkom prepise môže byť dôležitejšia rýchlosť, pri analýze viacerých podkladov dôkladnosť |
+| Prílohy a multimodalita | K textovému zadaniu môžete pridať napríklad fotku, PDF alebo tabuľku. Uveďte, čo má Gemini v prílohe nájsť a o ktoré údaje sa má pri odpovedi oprieť |
+| Hlas a Gemini Live | Hlasový vstup slúži na nadiktovanie zadania. Gemini Live sa hodí na priebežný rozhovor, napríklad pri nácviku prezentácie, ak ho zariadenie a účet podporujú |
+
+### Nástroje a prepojené aplikácie
+
+| Prvok | Čo robí a kedy sa hodí |
+| --- | --- |
+| Canvas | Pracovná plocha na tvorbu a úpravu obsahu. Hodí sa napríklad pri postupnej úprave dlhšieho textu alebo kódu |
+| Deep Research | Pomáha pripraviť plán rešerše a spracovať zistenia z viacerých zdrojov. Pred spustením skontrolujte rozsah a po dokončení otvorte kľúčové citácie |
+| Google aplikácie | Prepojené služby ako Gmail, Disk, Dokumenty alebo Tabuľky môžu podľa účtu sprístupniť relevantné podklady. Napríklad zhrniete povolený dokument z Disku bez kopírovania celej zložky |
+
+### Práca s odpoveďou
+
+1. Spresnite výsledok ďalším pokynom, napríklad skráťte iba úvod a ponechajte pôvodné fakty
+2. Overte čísla v podklade, dátumy v pôvodnom dokumente a citácie otvorením zdroja
+3. Skopírujte, exportujte alebo zdieľajte iba skontrolovaný výsledok a len s určenými príjemcami
+
+Dostupnosť prvkov závisí od zariadenia, účtu a nastavení organizácie. Rozloženie a názvy v aplikácii sa môžu líšiť od snímok v prezentácii.
 
 ## 🧪 Praktické cvičenia
 
@@ -81,6 +107,42 @@ Pri porovnávaní správ si zapíšte použitý účet, prílohy a znenie zadani
 6. Po prenose zopakujte jedno zadanie na rovnakom vstupe a porovnajte kritériá výsledku, nie doslovné znenie odpovede
 
 **Príklad:** Asistent má zachovať pravidlo, že predmet e-mailu začína názvom projektu v hranatej zátvorke. Ak v prenesenom kontexte chýba termín, správny výsledok ho označí ako neznámy. Nevymyslí ho ani nepreberie dátum z nesúvisiacej konverzácie.
+
+## 🔁 Vzorový prompt na import konverzačnej pamäte
+
+Tento prompt skopírujte do zdrojového asistenta, napríklad ChatGPT alebo Claude. V Gemini sa potom používa skontrolovaný súhrn z odpovede, nie samotný prompt.
+
+```text
+Pomáhaš mi importovať kontext z jedného asistenta s umelou inteligenciou do druhého. Tvojou úlohou je prejsť naše minulé konverzácie a zhrnúť, čo o mne vieš.
+
+Vo výstupe nepoužívaj žiadne zámená prvej osoby (ja, môj, mňa, moje) ani druhej osoby (ty, tvoj, teba, tvoje). Namiesto toho hovor o osobe, o ktorej si sa učil, ako o „používateľovi“ alebo použi neutrálne vyjadrenie.
+
+Ak je to možné, zachovaj slová používateľa doslovne, najmä v prípade inštrukcií a preferencií.
+
+Kategórie (výstup v tomto poradí):
+1. Demografické údaje: preferované mená, povolanie, vzdelanie a oblasť, kde žijem.
+2. Záujmy a preferencie: čomu sa trvale a aktívne venujem (nevychádzaj len z vlastníctva určitých vecí či jednorazových nákupov).
+3. Vzťahy: potvrdené trvalé vzťahy.
+4. Udalosti, projekty a plány s dátumami: záznam významných nedávnych aktivít.
+5. Inštrukcie: pravidlá, ktoré som ti výslovne prikázal(a) dodržiavať v budúcnosti, „vždy rob X“, „nikdy nerob Y“ a opravy tvojho správania. V súhrne uveď iba pravidlá z uložených zmienok, nie z konverzácií.
+
+Formát:
+Obsah prezentuj v označenej sekcii rozdelený podľa kategórií uvedených vyššie. Snaž sa jednotlivé záznamy podložiť doslovnými citátmi z mojich pokynov. Každý záznam naformátuj takto:
+* Používateľ(ka) sa volá <meno>.
+    * Dôkaz: Používateľ(ka) povedal(a) „volaj ma <meno>“. Dátum: [RRRR-MM-DD].
+
+Výstup:
+- Vypíš IBA požadované informácie. Nepridávaj žiadnu konverzačnú vatu, úvodný text ani záverečné pozdravy.
+
+Na záver doplň vetu „Importované zo služby <názov>“, kde názov je ChatGPT, Claude, Grok atď. Musí to byť úplne posledný text v tvojej odpovedi.
+```
+
+### Krátky návod
+
+1. Skopírujte blok vyššie pomocou ikony v pravom hornom rohu a vložte ho do četu v ChatGPT alebo Claude
+2. V získanom súhrne opravte nepresnosti a odstráňte citlivé údaje, údaje tretích osôb a jednorazové detaily, ktoré netreba prenášať
+3. Ak je natívny import pamäte na účte dostupný, vložte schválený súhrn do poľa na import pamäte podľa [oficiálneho návodu Google](https://support.google.com/gemini/answer/16868299?hl=sk)
+4. Na Slovensku podľa dokumentácie Google natívny import zatiaľ nie je dostupný. Súhrn vložte do nového četu v Gemini ako kontext tejto konverzácie. Nejde o trvalé uloženie pamäte ani o import celej histórie
 
 ## 📚 Oficiálne zdroje a dokumentácia Gemini
 
