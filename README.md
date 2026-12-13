@@ -36,6 +36,10 @@ Namiesto „Zhrň objednávky“ je užitočnejšie zadať: „Z priloženého C
 
 ## ⌨️ Používateľské rozhranie Gemini
 
+![Snímka používateľského rozhrania Gemini so 16 označenými prvkami](ai_obrazky/gemini_pouzivatelske_rozhranie.png)
+
+*Snímka z prezentácie. Údaje účtu, história konverzácií a poloha sú skryté.*
+
 ![Mapa rozhrania Google Gemini z prezentácie](ai_obrazky/gemini_mapa_rozhrania.png)
 
 Mapa z [prezentácie](materials/google_gemini_i_zaciatocnik.pdf) rozdeľuje rozhranie na päť častí: ľavý panel, čet, nástroje, prepojené aplikácie a prácu s odpoveďou.
