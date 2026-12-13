@@ -90,7 +90,13 @@ Mesačné ceny pre osobné účty v eurách podľa [slovenského cenníka Google
 | Google AI Ultra 5× | 99,99 € | Pri náročnej tvorbe alebo práci vo veľkom objeme, ak limity Pro pravidelne brzdia prácu |
 | Google AI Ultra 20× | 219,99 € | Pri vysokom objeme práce, ak nestačí ani Ultra 5× a vyššie limity sa preukázateľne oplatia |
 
-**Moje odporúčanie:** Začal by som bezplatnou tarifou. Ak chýba len viac priestoru na bežnú prácu v Gemini, zvolil by som Plus. Pro by som vybral pri každodennej práci s dokumentmi alebo rešeršami, ak sa limity Plus opakovane míňajú. Ultra má zmysel až po zmeraní toho, koľko práce kvôli limitom Pro skutočne stojí.
+**Moje odporúčanie:** Osobne používam **Google AI Pro s 5 TB úložiska za 9,99 € mesačne**. Pri výbere zohľadňujem aj možnosti a výhody, ktoré mám k dispozícii ako študent a lektor. Ak ste študent, lektor alebo učiteľ, overte si ponuku pre svoj účet. Suma 9,99 € je cena zobrazená na mojom účte, nie bežná cena pre každého.
+
+![Profil používateľa s označením Pro; e-mail je skrytý](ai_obrazky/google_ai_pro_profil.png)
+
+![Google AI Pro s 5 TB za 9,99 € mesačne na osobnom účte](ai_obrazky/google_ai_pro_osobna_tarifa.png)
+
+**Ak vyberáte tarifu bez individuálnej ponuky:** Začal by som bezplatnou tarifou. Ak chýba len viac priestoru na bežnú prácu v Gemini, zvolil by som Plus. Pro by som vybral pri každodennej práci s dokumentmi alebo rešeršami, ak sa limity Plus opakovane míňajú. Ultra má zmysel až po zmeraní toho, koľko práce kvôli limitom Pro skutočne stojí.
 
 Pred objednaním skontrolujte cenu po prihlásení, prípadnú akciu a dostupnosť funkcií. Osobné tarify nezamieňajte s [firemným Google Workspace](https://workspace.google.com/intl/sk/pricing.html) ani s [účtovaním Gemini API](https://ai.google.dev/gemini-api/docs/pricing).
 
