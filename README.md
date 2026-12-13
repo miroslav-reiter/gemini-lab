@@ -78,6 +78,22 @@ Mapa z [prezentácie](materials/google_gemini_i_zaciatocnik.pdf) rozdeľuje rozh
 
 Dostupnosť prvkov závisí od zariadenia, účtu a nastavení organizácie. Rozloženie a názvy v aplikácii sa môžu líšiť od snímok v prezentácii.
 
+## 💳 Tarify Google Gemini a ceny na Slovensku
+
+Mesačné ceny pre osobné účty v eurách podľa [slovenského cenníka Google Gemini](https://gemini.google/sk/subscriptions/?hl=sk), overené 13. 12. 2026.
+
+| Tarifa | Mesačná cena | Čo dáva zmysel |
+| --- | ---: | --- |
+| Gemini bez predplatného | 0 € | Začať s četom, promptmi a bežnými úlohami, ak základné limity stačia |
+| Google AI Plus | 4,99 € | Najlacnejší platený krok, ak pri pravidelnej práci narážate na bezplatné limity. Google uvádza dvojnásobné limity oproti bezplatnej tarife a 400 GB úložiska |
+| Google AI Pro | 21,99 € | Na každodennú prácu s dokumentmi, rešeršami a aplikáciami Google, keď už Plus nestačí. Google uvádza štvornásobné limity oproti bezplatnej tarife a 5 TB úložiska |
+| Google AI Ultra 5× | 99,99 € | Pri náročnej tvorbe alebo práci vo veľkom objeme, ak limity Pro pravidelne brzdia prácu |
+| Google AI Ultra 20× | 219,99 € | Pri vysokom objeme práce, ak nestačí ani Ultra 5× a vyššie limity sa preukázateľne oplatia |
+
+**Moje odporúčanie:** Začal by som bezplatnou tarifou. Ak chýba len viac priestoru na bežnú prácu v Gemini, zvolil by som Plus. Pro by som vybral pri každodennej práci s dokumentmi alebo rešeršami, ak sa limity Plus opakovane míňajú. Ultra má zmysel až po zmeraní toho, koľko práce kvôli limitom Pro skutočne stojí.
+
+Pred objednaním skontrolujte cenu po prihlásení, prípadnú akciu a dostupnosť funkcií. Osobné tarify nezamieňajte s [firemným Google Workspace](https://workspace.google.com/intl/sk/pricing.html) ani s [účtovaním Gemini API](https://ai.google.dev/gemini-api/docs/pricing).
+
 ## 🧪 Praktické cvičenia
 
 | Cvičenie | Zadanie | Kontrola výsledku |
