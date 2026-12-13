@@ -80,15 +80,15 @@ Dostupnosť prvkov závisí od zariadenia, účtu a nastavení organizácie. Roz
 
 ### Základné klávesové skratky
 
-| Funkcia | Microsoft Windows | macOS |
-|---|---|---|
-| Otvorenie nového četu | `Ctrl + Shift + O` | Overte v ponuke Gemini |
-| Vyhľadávanie v četoch | `Ctrl + Shift + K` | Overte v ponuke Gemini |
-| Otvorenie alebo zatvorenie bočného panela | `Ctrl + \` | Overte v ponuke Gemini |
-| Prechod do vstupného poľa | `Shift + Esc` | Overte v ponuke Gemini |
-| Spustenie alebo zastavenie diktovania | `Ctrl + Shift + D` | Overte v ponuke Gemini |
-| Prepnutie modelu | `Ctrl + Shift + M` | Overte v ponuke Gemini |
-| Zobrazenie klávesových skratiek | `Ctrl + /` | Otvorte ponuku Gemini |
+| Funkcia | Microsoft Windows |
+|---|---|
+| Otvorenie nového četu | `Ctrl + Shift + O` |
+| Vyhľadávanie v četoch | `Ctrl + Shift + K` |
+| Otvorenie alebo zatvorenie bočného panela | `Ctrl + \` |
+| Prechod do vstupného poľa | `Shift + Esc` |
+| Spustenie alebo zastavenie diktovania | `Ctrl + Shift + D` |
+| Prepnutie modelu | `Ctrl + Shift + M` |
+| Zobrazenie klávesových skratiek | `Ctrl + /` |
 
 ### Práca vo vstupnom poli Gemini
 
@@ -96,9 +96,8 @@ Dostupnosť prvkov závisí od zariadenia, účtu a nastavení organizácie. Roz
 |---|---|---|
 | Odoslanie správy | `Enter` | `Enter` |
 | Nový riadok bez odoslania | `Shift + Enter` | `Shift + Enter` |
-| Zrušenie aktuálnej akcie podľa stavu vstupného poľa | `Esc` | Overte v ponuke Gemini |
 
-**Poznámka:** Skratky pre Windows vychádzajú zo snímky ponuky webovej aplikácie [Google Gemini](https://gemini.google.com/). Na macOS si skratky aplikácie overte priamo v ponuke **Klávesové skratky** (*Keyboard shortcuts*). Kombinácie so `Ctrl` nenahrádzajte automaticky klávesom `Cmd`. Dostupnosť môže závisieť od prehliadača, rozloženia klávesnice a účtu.
+Vo Windowse kláves `Esc` zruší aktuálnu akciu podľa stavu vstupného poľa.
 
 ## 💳 Tarify Google Gemini a ceny na Slovensku
 
