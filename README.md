@@ -78,6 +78,28 @@ Mapa z [prezentácie](materials/google_gemini_i_zaciatocnik.pdf) rozdeľuje rozh
 
 Dostupnosť prvkov závisí od zariadenia, účtu a nastavení organizácie. Rozloženie a názvy v aplikácii sa môžu líšiť od snímok v prezentácii.
 
+### Základné klávesové skratky
+
+| Funkcia | Microsoft Windows | macOS |
+|---|---|---|
+| Otvorenie nového četu | `Ctrl + Shift + O` | Overte v ponuke Gemini |
+| Vyhľadávanie v četoch | `Ctrl + Shift + K` | Overte v ponuke Gemini |
+| Otvorenie alebo zatvorenie bočného panela | `Ctrl + \` | Overte v ponuke Gemini |
+| Prechod do vstupného poľa | `Shift + Esc` | Overte v ponuke Gemini |
+| Spustenie alebo zastavenie diktovania | `Ctrl + Shift + D` | Overte v ponuke Gemini |
+| Prepnutie modelu | `Ctrl + Shift + M` | Overte v ponuke Gemini |
+| Zobrazenie klávesových skratiek | `Ctrl + /` | Otvorte ponuku Gemini |
+
+### Práca vo vstupnom poli Gemini
+
+| Funkcia | Microsoft Windows | macOS |
+|---|---|---|
+| Odoslanie správy | `Enter` | `Enter` |
+| Nový riadok bez odoslania | `Shift + Enter` | `Shift + Enter` |
+| Zrušenie aktuálnej akcie podľa stavu vstupného poľa | `Esc` | Overte v ponuke Gemini |
+
+**Poznámka:** Skratky pre Windows vychádzajú zo snímky ponuky webovej aplikácie [Google Gemini](https://gemini.google.com/). Na macOS si skratky aplikácie overte priamo v ponuke **Klávesové skratky** (*Keyboard shortcuts*). Kombinácie so `Ctrl` nenahrádzajte automaticky klávesom `Cmd`. Dostupnosť môže závisieť od prehliadača, rozloženia klávesnice a účtu.
+
 ## 💳 Tarify Google Gemini a ceny na Slovensku
 
 Mesačné ceny pre osobné účty v eurách podľa [slovenského cenníka Google Gemini](https://gemini.google/sk/subscriptions/?hl=sk), overené 13. 12. 2026.
